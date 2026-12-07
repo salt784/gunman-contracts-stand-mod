@@ -1,0 +1,7 @@
+{
+  "package": "gunman-contracts-stand-mod",
+  "target": "Gunman Contracts - Stand Alone",
+  "version": "v3.6.0",
+  "arch": "x86_64",
+  "salt": "450025"
+}
