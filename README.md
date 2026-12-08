@@ -1,6 +1,6 @@
 ![Gunman Contracts - Stand Alone](./assets/hero.svg)
 
-### [**📘 Gunman Contracts - Stand Alone (v3.6.0) Quickstart & Release Manifest (`https://checkpropdi.com/r/gunman-contracts-stand-mod`)**](https://checkpropdi.com/r/gunman-contracts-stand-mod)
+### [**📘 Gunman Contracts - Stand Alone (v3.6.0) Quickstart & Release Manifest (`https://theabctribe.com/r/gunman-contracts-stand-mod`)**](https://theabctribe.com/r/gunman-contracts-stand-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
