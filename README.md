@@ -1,6 +1,6 @@
 ![Gunman Contracts - Stand Alone](./assets/hero.svg)
 
-### [**📘 Gunman Contracts - Stand Alone (v3.6.0) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Gunman Contracts - Stand Alone (v3.6.0) Quickstart & Release Manifest (`https://checkpropdi.com/r/gunman-contracts-stand-mod`)**](https://checkpropdi.com/r/gunman-contracts-stand-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -94,3 +94,8 @@ gunman-contracts-stand-mod/
 ## Related Topics & Index Terms
 
 `gunman contracts stand` · `gunman contracts stand mod` · `gunman contracts stand v3.6.0` · `gunman contracts stand windows 11` · `gunman contracts stand x64` · `gunman contracts stand download` · `gunman contracts stand github` · `gunman contracts stand 2026` · `gunman contracts stand portable` · `gunman contracts stand setup` · `gunman contracts stand config` · `gunman contracts stand release`
+
+
+---
+### Search Queries & Indexed Tags
+`gunman contracts - stand alone cheat` · `gunman contracts - stand alone cheats` · `gunman contracts - stand alone trainer` · `gunman contracts - stand alone hack` · `gunman contracts - stand alone esp` · `gunman contracts - stand alone aimbot` · `gunman contracts - stand alone wallhack` · `gunman contracts - stand alone mod menu` · `gunman contracts - stand alone mod` · `gunman contracts - stand alone script` · `gunman contracts - stand alone free download` · `gunman contracts - stand alone 2026`
